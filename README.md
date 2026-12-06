@@ -17,7 +17,7 @@ The objective is to transform millions of individual trip records into meaningfu
 ## EXECUTIVE SUMMARY 
 
 **1.	When and where does the Yellow Taxi Demand concentrate?**
-<img width="1294" height="713" alt="Screenshot (709)" src="https://github.com/user-attachments/assets/b110f6e6-b6ff-49c9-9f32-dc13308fe3f0" />
+<img width="1307" height="717" alt="Q1" src="https://github.com/user-attachments/assets/1898bfbd-ce3a-4c25-9a46-5c8c931e2be7" />
 
   **Evening has the biggest demand of Yellow Taxi throughout the day:** After counting the total transaction counts across the hours of the day, it indicates that 6 PM, 5 PM, and 7 PM have the highest transactions, having 2,394,860; 2,188,903; and 2,173,395 transactions respectively within the entire 9-month database. 
 Weekends average more transactions per day than weekdays: After getting the average transaction counts of Saturdays, and Sundays against Mondays to Fridays with their counts throughout the 9-month data, it states that weekends have 119,884.20 average transaction while weekdays have the average transaction of 116,319.87 indicating that taxis have slightly more demands during weekends than weekdays.
@@ -27,7 +27,7 @@ Weekends average more transactions per day than weekdays: After getting the aver
   **Yellow Taxi’s transaction count month-over-month:** From January to September, transaction volume fluctuated significantly before showing a strong recovery in September. After a sharp 18.91% drop in February (down to roughly 3.02M transactions), activity rebounded strongly in March with a 30.85% surge and peaked in May at 4.09M transactions (+6.78%). This was followed by a steady summer slowdown across June (-6.20%), July (-8.00%), and August (-5.48%), hitting a post-spring low of 3.34M before bouncing back with a 16.16% jump in September to reach 3.88M transactions.
 
 **2.	What factors are associated with higher recorded trip charge?**
-<img width="1324" height="728" alt="Screenshot (704)" src="https://github.com/user-attachments/assets/bcf7cdc4-fd81-4eb9-80f5-557f13f006cb" />
+<img width="1338" height="737" alt="Q2 Dashboard" src="https://github.com/user-attachments/assets/ffef8fd4-c4d1-4e87-b50f-824e9a30a056" />
 
   **Fare Composition:** On average, a taxi ride costs $30.60, with the base fare making up the vast majority of the bill at $21.65 (70.77%). The remaining 29.23% comes from variable additions, led by passenger tips at $2.87 (9.38%) and congestion surcharges at $1.67 (5.47%). Smaller fees, including extra charges ($1.14), improvement surcharges ($0.98), tolls ($0.55), the CBD congestion fee ($0.54), MTA tax ($0.49), and airport fees ($0.13), each account for less than 4% of the total cost.  
 
@@ -40,7 +40,7 @@ Weekends average more transactions per day than weekdays: After getting the aver
   **Tipping Pattern:** The tipping pattern is limited on credit card and flex fare trips because they are the only payment types that has records of tip amounts among the others. After correlating the tipping pattern to multiple columns of the database, it is found out that the farther the trip the bigger the average tip amount would be, and the chance to get a tip in general as well. In terms of duration, 55 to 75-minute rides have the peak average tip amount within 0 to 240 Minutes range, having $8.13 to $8.63. In terms of rate code, Nassau and Westchester out-of-city rides has the biggest average tip amount having $17.75. Meanwhile, in terms of passenger counts, tip amount barely varies in the counts of passengers in the ride. 
 
 **3.	How do trip distance, duration, and timing affect taxi operations?**
-<img width="1296" height="750" alt="Screenshot (708)" src="https://github.com/user-attachments/assets/55a148ef-82b3-4e65-a4e9-53e2de75ede5" />
+<img width="1342" height="742" alt="Q3 Dashboard" src="https://github.com/user-attachments/assets/0f0bd82b-21cf-4fe2-a70e-2812d083a78d" />
 
   **Trip Distribution According to Trip Distance:** After grouping the trip distances by 0.2 miles and getting the total distribution of the entire 9-month taxi trip database according to trip distance from 0 to 100 miles, it is found out that the trip count per distance forms a right-skewed distribution. The bulk of the distribution, roughly 75% of all trips, clusters tightly between 0 and 4 miles, peaking at 0.8 to 1 mile (7.40%) and 1 to 1.2 miles (7.14%). Beyond 4 miles, the data flattens out into a long right tail stretching all the way to 100 miles. While individual distance groups in this tail make up less than 1% of trips each, they represent infrequent, long-distance journeys like JFK Airport transfers (15.1 to 20.0 miles). It indicates that most of the trips are under 4 miles concentrating in 0.8- to 1-mile-short trips.
 
@@ -53,7 +53,7 @@ Weekends average more transactions per day than weekdays: After getting the aver
   **Average trip volume and duration in every day of the week:** Taxi activity follows a distinct weekly rhythm, building steadily from a slow start on Monday to a mid-to-late-week peak. Average daily trip volume starts at its lowest point on Monday (98,045 trips/day) and climbs each day until peaking on Thursday (126,302 trips per day), with Saturday ranking a close second (125,986 trips/day) due to weekend leisure and nightlife demand. Average trip duration follows a similar weekday pattern, rising from 17.48 minutes on Monday to a congestion peak of 18.64 minutes on Thursday, before dropping sharply over the weekend to 16.67 minutes on Saturday and 16.31 minutes on Sunday, when lighter commuter traffic allows rides to move faster despite high Saturday volume.
 
 **4.	What unusual payments and fare patterns appeared in the dataset?**
-<img width="1315" height="732" alt="Screenshot (707)" src="https://github.com/user-attachments/assets/2f6b3a0e-7359-42db-ad3a-84db923ccfc4" />
+<img width="1338" height="750" alt="Q4 Dashboard" src="https://github.com/user-attachments/assets/3d5f965c-4e22-4d76-8a00-275e5d0bdce8" />
 
   **Payment Reversals:** Throughout the 9-month-database it is found out that 176,516 out of 33 million transactions have negative fares, and 89.39% of these negative-fare transactions have exact duplicates with positive fares, having the same payment type, rate code ID, vendor ID, pick-up and drop off location and time, it only reversing the value of their fees and surcharges. It indicates that these might be an intentional reversal of the drivers or operators to nullify an existing transaction record as most of these duplicated records are present in payment types: 4 and 3 which corresponds to disputed fares and fares with no charges. Additionally, throughout the entire database, there is no transaction having payment type number 6 which corresponds to “nullified transactions”.
 
