@@ -1,4 +1,6 @@
-# NYC-TLC-Taxi-Operation-Analysis-
+# NYC-TLC-Taxi-Data-Analysis-
+<img width="2048" height="768" alt="NYC Yellow Taxi Data Analysis Banner" src="https://github.com/user-attachments/assets/aff2aec4-6d41-490c-955a-72fd5879d5f3" />
+
 ## OVERVIEW: 
 New York City's Yellow Taxi industry operates in a highly dynamic urban transportation environment. Demand fluctuates throughout the day, across weekdays and weekends, and between different neighborhoods. These variations create operational challenges for taxi operators, industry associations, and transportation stakeholders who need to understand where and when taxi services are being utilized.
 
@@ -6,6 +8,9 @@ However, understanding the industry's performance requires more than simply look
 
 To provide an evidence-based perspective, an independent data analyst conducts a nine-month analysis of NYC TLC Yellow Taxi trip records, covering January through September 2026.
 The objective is to transform millions of individual trip records into meaningful market intelligence that can help stakeholders understand demand patterns, assess recorded transaction activity, and identify operational and data-quality trends.
+
+Here is the NYC TLC Data Page: 
+[NYC Taxi & Limousine Commission Trip Record Data Page](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page)
 
 #### QUESTIONS:
 
@@ -66,7 +71,7 @@ Weekends average more transactions per day than weekdays: After getting the aver
 2.	Transportation stakeholders could monitor fare composition across rate codes and trip characteristics to better understand how base fares, surcharges, tolls, and tips contribute to recorded transaction amounts. For operators, this could also support more transparent communication of fare components to passengers.
 3.	Taxi operators could consider trip-duration and demand patterns when planning driver shifts and operational coverage. The concentration of short-duration trips suggests that a substantial portion of recorded taxi activity involves relatively short urban journeys, while longer trips represent a smaller but distinct segment of operations.
 4.	Data administrators, operators, and relevant transportation stakeholders could strengthen transaction validation and reconciliation procedures by:
--	Reviewing negative-positive transaction pairs: Investigate matching records to determine whether they represent intentional reversals, adjustments, or other transaction activity.
+-	**Reviewing negative-positive transaction pairs:** Investigate matching records to determine whether they represent intentional reversals, adjustments, or other transaction activity.
 -	**Validating surcharge calculations:** Review MTA tax and improvement surcharge values against the applicable fare rules, rate codes, and effective dates.
 -	**Flagging unusual fare records:** Establish automated review criteria for trips with unusually high or low fares relative to their recorded distance and duration.
 -	**Improving transaction documentation:** Maintain clearer records of adjustments, disputes, and voided transactions to make subsequent auditing easier.
